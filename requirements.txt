@@ -1,0 +1,2 @@
+# PolluxBot CDM — install for Streamlit Cloud / pip
+-e .[ui,ingest,dev]

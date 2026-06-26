@@ -1,0 +1,60 @@
+# Secrets & local config
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# DuckDB & local data (rebuilt via first-run / load-cdm)
+data/*.duckdb
+data/*.duckdb.wal
+data/**/*.duckdb
+data/**/*.duckdb.wal
+data/processed/*
+!data/processed/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/cache/
+.cache/
+data/.fbref_cache/
+
+# Generated reports (regenerate via scripts)
+data/processed/*.md
+!data/processed/.gitkeep
+
+# Trained model artefacts (regenerate via phase2)
+models/*.pkl
+models/*.cbm
+models/*.joblib
+!models/.gitkeep
+
+# Notebooks
+notebooks/.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Dev scratch (keep repo clean)
+_test_*.py
+downloaded_files/
+polluxbot_cdm.egg-info/
