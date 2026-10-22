@@ -1,5 +1,5 @@
-# PolluxBot CDM - commandes Windows
-# Usage: cd algo-pollux puis .\run.ps1 test
+# Commandes Windows du projet
+# Usage: .\run.ps1 <action>  (depuis la racine du repo)
 param(
     [ValidateSet("test", "test-all", "phase1", "phase2", "phase3", "app", "all", "install-ui", "audit", "load-cdm", "first-run")]
     [string]$Action = "all"

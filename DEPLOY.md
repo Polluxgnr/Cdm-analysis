@@ -1,33 +1,4 @@
-# Déploiement & coûts API — PolluxBot CDM
-
-## Publier sur GitHub (première fois)
-
-Depuis PowerShell, dans le dossier du projet **sans secrets** :
-
-```powershell
-cd "c:\Users\PolluxGronier\Downloads\Project ia foot cdm\algo-pollux"
-
-# Vérifier qu'aucun secret n'est listé
-git status
-# Tu ne dois PAS voir : .env, .venv/, *.duckdb
-
-git init
-git add .
-git status
-git commit -m "PolluxBot CDM v2.1 — dashboard prédictions Coupe du Monde 2026"
-
-git branch -M main
-git remote add origin https://github.com/VOTRE_USER/polluxbot-cdm.git
-git push -u origin main
-```
-
-Crée d'abord le repo vide sur [github.com/new](https://github.com/new) (sans README ni .gitignore — déjà dans le projet).
-
-### Alternative : repo `polluxbot-cdm/`
-
-Le dossier `polluxbot-cdm/` est une copie synchronisée pour publication. Mêmes commandes en remplaçant le `cd`.
-
----
+# Déploiement et coûts API
 
 ## Rendre l'app accessible à d'autres
 
@@ -53,7 +24,7 @@ Pour un portfolio open-source, le modèle sain est :
 
 ## Coûts des APIs (2026)
 
-| Service | Gratuit ? | Usage PolluxBot | Risque si app publique |
+| Service | Gratuit ? | Usage | Risque si app publique |
 |---------|-----------|-----------------|------------------------|
 | **FBref / soccerdata** | Oui | Scores, joueurs | Rate-limit IP — pas de facturation |
 | **Open-Meteo** | Oui | Météo stades | Illimité raisonnable |
@@ -76,7 +47,7 @@ Pour un portfolio open-source, le modèle sain est :
 
 ## Héberger sur Streamlit Community Cloud (gratuit)
 
-1. Pousse le repo sur GitHub (voir ci-dessus).
+1. Forke ou clone le repo sur ton compte GitHub.
 2. Va sur [share.streamlit.io](https://share.streamlit.io) → **New app** → sélectionne le repo.
 3. **Main file path** : `app.py`  
 4. **Secrets** (Settings → Secrets) — copie depuis `.streamlit/secrets.toml.example` :

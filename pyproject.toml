@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "polluxbot-cdm"
 version = "2.1.0"
-description = "PolluxBot CDM — Bloomberg-style sports betting intelligence"
+description = "World Cup 2026 match predictions and tournament simulation dashboard"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
